@@ -46,7 +46,7 @@
     "minimatch": "^10.2.4",
     "minimist": "^1.2.8",
     "node-cron": "^3.0.3",
-    "nodemailer": "^8.0.1",
+    "nodemailer": "^8.0.5",
     "undici": "^6.20.1"
   },
   "devDependencies": {
